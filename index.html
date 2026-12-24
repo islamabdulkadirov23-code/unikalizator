@@ -54,6 +54,7 @@ button:disabled{opacity:.4;cursor:default}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 footer{color:var(--ink2);font-size:12px;line-height:18px}
 footer a{color:inherit}
+.by{margin:12px 0 0;text-align:center;font-size:13px;font-weight:500;color:var(--ink);opacity:.4}
 </style>
 </head>
 <body>
@@ -83,7 +84,7 @@ footer a{color:inherit}
   <button id="all" type="button" hidden></button>
   <section id="list" aria-label="Готовое видео"></section>
   <section id="tg" class="panel tg" hidden><p class="sub">Не получилось внутри Телеграма? Открой в браузере и повтори там.</p><button id="tgopen" type="button">Открыть в браузере</button></section>
-  <footer>Внутри: <a href="https://github.com/Vanilagy/mediabunny">Mediabunny</a> (MPL 2.0) и кодировщик AAC из <a href="https://ffmpeg.org">FFmpeg</a> (LGPL 2.1).</footer>
+  <footer>Внутри: <a href="https://github.com/Vanilagy/mediabunny">Mediabunny</a> (MPL 2.0) и кодировщик AAC из <a href="https://ffmpeg.org">FFmpeg</a> (LGPL 2.1).<p class="by">by laenholt</p></footer>
 </main>
 <template id="card"><article class="panel res"><video controls playsinline preload="metadata"></video><div><h3></h3><p class="sub"></p><button type="button">Сохранить</button></div></article></template>
 <script>// Узор Banner Link для анимации (Remotion, HTML, After Effects-скрипты).
