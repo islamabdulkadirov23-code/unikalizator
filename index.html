@@ -30,7 +30,7 @@ button:disabled{opacity:.4;cursor:default}
 #go{min-height:56px;background:var(--fill);color:#fff;box-shadow:0 6px 10px rgb(0 94 239/.25)}
 #go:disabled{box-shadow:none}
 .row{display:flex;align-items:center;gap:8px;padding:12px 12px 12px 20px;min-width:0}
-.row legend{float:left;font-size:16px;margin-right:auto;padding:0;font-weight:600}
+.row b{font-size:16px;margin-right:auto;padding:0;font-weight:600}
 .row label{position:relative;cursor:pointer}
 .row span{display:grid;place-items:center;width:52px;height:44px;border-radius:99px;font-weight:500;color:var(--blue);background:var(--soft)}
 .row :checked+span{background:var(--fill);color:#fff}
@@ -63,9 +63,9 @@ footer a{color:inherit}
     <span id="name">Выбери рилс</span>
     <span id="hint" class="sub">Готовый рилс в MP4 или MOV</span>
   </label>
-  <fieldset class="panel row lock"><legend>Сколько версий</legend>
+  <div class="panel row lock" role="radiogroup" aria-labelledby="nl"><b id="nl">Сколько версий</b>
     <label><input type="radio" name="n" value="1"><span>1</span></label><label><input type="radio" name="n" value="3" checked><span>3</span></label><label><input type="radio" name="n" value="5"><span>5</span></label>
-  </fieldset>
+  </div>
   <p id="err" role="alert" hidden></p>
   <button id="go" type="button" disabled>Уникализировать</button>
   <section id="work" class="panel" hidden>
